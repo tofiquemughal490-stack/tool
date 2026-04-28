@@ -1,0 +1,1265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>ToolHub Pro | Free Image & PDF Tools Online</title>
+  <meta name="description" content="Professional suite of free online tools: compress images, convert PDF, merge documents, resize photos, and more. 100% browser-based, fast, and secure.">
+  <meta name="keywords" content="image tools, pdf tools, compress image, pdf converter, image resizer, pdf merger, free online tools, productivity">
+  <meta name="author" content="ToolHub Pro">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.toolhubpro.com/">
+  <!-- Open Graph / Social Media -->
+  <meta property="og:title" content="ToolHub Pro - Ultimate Free Image & PDF Toolkit">
+  <meta property="og:description" content="30+ powerful tools for images and PDFs. Fast, private, and completely free. No registration required.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://via.placeholder.com/1200x630?text=ToolHub+Pro">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- Preconnect & Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <!-- Font Awesome Icons (free CDN) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(135deg, #f8fafc 0%, #eef2ff 100%);
+      color: #0f172a;
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header / Navigation */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      padding: 20px 0;
+      gap: 20px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.8rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    .logo i {
+      background: none;
+      color: #3b82f6;
+      font-size: 2rem;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #334155;
+      font-weight: 500;
+      transition: 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: #2563eb;
+    }
+
+    .btn-outline {
+      border: 1px solid #cbd5e1;
+      padding: 8px 20px;
+      border-radius: 40px;
+      background: white;
+    }
+
+    .btn-outline:hover {
+      background: #f1f5f9;
+      border-color: #3b82f6;
+    }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      padding: 60px 0 40px;
+    }
+
+    .hero h1 {
+      font-size: 3.2rem;
+      font-weight: 800;
+      background: linear-gradient(to right, #0f172a, #2563eb);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      color: #475569;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .search-bar {
+      max-width: 600px;
+      margin: 40px auto 0;
+      display: flex;
+      background: white;
+      border-radius: 60px;
+      box-shadow: 0 10px 25px -5px rgba(0,0,0,0.05);
+      border: 1px solid #e2e8f0;
+      overflow: hidden;
+    }
+
+    .search-bar input {
+      flex: 1;
+      padding: 16px 24px;
+      border: none;
+      outline: none;
+      font-size: 1rem;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .search-bar button {
+      background: #2563eb;
+      border: none;
+      padding: 0 28px;
+      color: white;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.2s;
+      font-size: 1rem;
+    }
+
+    .search-bar button:hover {
+      background: #1d4ed8;
+    }
+
+    /* Category Tabs */
+    .categories {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+      margin: 40px 0 30px;
+    }
+
+    .cat-btn {
+      background: white;
+      border: 1px solid #e2e8f0;
+      padding: 10px 24px;
+      border-radius: 40px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+      font-size: 0.9rem;
+      color: #1e293b;
+    }
+
+    .cat-btn i {
+      margin-right: 8px;
+    }
+
+    .cat-btn.active {
+      background: #2563eb;
+      color: white;
+      border-color: #2563eb;
+      box-shadow: 0 8px 14px -8px rgba(37,99,235,0.4);
+    }
+
+    /* Tools Grid */
+    .tools-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 28px;
+      margin: 40px 0 60px;
+    }
+
+    .tool-card {
+      background: white;
+      border-radius: 28px;
+      padding: 24px;
+      transition: all 0.25s ease;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+      border: 1px solid #eef2ff;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .tool-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 30px -12px rgba(0,0,0,0.12);
+      border-color: #cbdff2;
+    }
+
+    .tool-icon {
+      font-size: 2.5rem;
+      color: #2563eb;
+      margin-bottom: 18px;
+    }
+
+    .tool-card h3 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .tool-card p {
+      color: #64748b;
+      font-size: 0.85rem;
+      margin-bottom: 16px;
+      line-height: 1.4;
+    }
+
+    .tool-badge {
+      display: inline-block;
+      background: #eef2ff;
+      padding: 4px 12px;
+      border-radius: 40px;
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: #1e40af;
+    }
+
+    /* Advertisement section (monetization ready) */
+    .ad-section {
+      background: #ffffffcc;
+      backdrop-filter: blur(2px);
+      border-radius: 32px;
+      padding: 20px;
+      text-align: center;
+      margin: 40px 0;
+      border: 1px solid #e2e8f0;
+    }
+
+    .ad-label {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: #64748b;
+      margin-bottom: 12px;
+    }
+
+    .ad-placeholder {
+      background: #f1f5f9;
+      border-radius: 20px;
+      padding: 30px;
+      color: #334155;
+      font-size: 0.9rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    /* Feature Stats */
+    .stats-row {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 30px;
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      border-radius: 48px;
+      padding: 50px 40px;
+      margin: 60px 0;
+      color: white;
+    }
+
+    .stat-item {
+      text-align: center;
+      flex: 1;
+      min-width: 150px;
+    }
+
+    .stat-number {
+      font-size: 2.5rem;
+      font-weight: 800;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid #e2e8f0;
+      padding: 40px 0 30px;
+      margin-top: 40px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 30px;
+    }
+
+    .footer-col h4 {
+      margin-bottom: 15px;
+      font-weight: 700;
+    }
+
+    .footer-col a {
+      display: block;
+      color: #64748b;
+      text-decoration: none;
+      font-size: 0.85rem;
+      margin-bottom: 8px;
+    }
+
+    .footer-col a:hover {
+      color: #2563eb;
+    }
+
+    .copyright {
+      text-align: center;
+      padding-top: 30px;
+      font-size: 0.8rem;
+      color: #64748b;
+    }
+
+    /* responsive */
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2.2rem;
+      }
+      .navbar {
+        flex-direction: column;
+        text-align: center;
+      }
+      .stats-row {
+        flex-direction: column;
+        text-align: center;
+      }
+      .container {
+        padding: 0 20px;
+      }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .tool-card {
+      animation: fadeIn 0.4s ease forwards;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <!-- Navigation -->
+  <div class="navbar">
+    <div class="logo">
+      <i class="fas fa-cogs"></i>
+      <span>ToolHub Pro</span>
+    </div>
+    <div class="nav-links">
+      <a href="#">Home</a>
+      <a href="#">Image Tools</a>
+      <a href="#">PDF Tools</a>
+      <a href="#">Blog</a>
+      <a href="#" class="btn-outline"><i class="fas fa-star"></i> Favorites</a>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <div class="hero">
+    <h1>Your All-in-One Toolkit<br>for Images & PDFs</h1>
+    <p>Free, fast, and secure — over 30 professional tools to edit, compress, convert, and optimize your files directly in your browser.</p>
+    <div class="search-bar">
+      <input type="text" id="toolSearch" placeholder="Search tools... e.g., 'compress image', 'merge PDF'">
+      <button id="searchBtn"><i class="fas fa-search"></i> Search</button>
+    </div>
+  </div>
+
+  <!-- Ad Space (Google AdSense ready) -->
+  <div class="ad-section">
+    <div class="ad-label">SPONSORED — ADVERTISEMENT</div>
+    <div class="ad-placeholder" id="googleAdSlot">
+      <i class="fas fa-ad" style="font-size: 1.5rem;"></i>
+      <span>Your Google AdSense Ad Unit — Replace with your code (data-ad-slot)</span>
+      <small style="display: block; width:100%; margin-top:6px;">📌 Insert AdSense script in &lt;head&gt; or replace this div with <ins> class="adsbygoogle"</ins></small>
+    </div>
+    <!-- Simple ID configuration for demo -->
+    <div style="margin-top: 16px; background:#f9f9ff; border-radius: 60px; padding: 10px 18px; display: inline-block; font-size:13px;">
+      <label>🔧 Ad Unit ID (optional): <input type="text" id="adsenseInput" placeholder="ca-pub-XXXX/123456789" style="border-radius: 40px; border:1px solid #ccc; padding:5px 12px;"></label>
+      <button id="applyAdBtn" style="background:#3b82f6; border:none; border-radius:40px; padding:5px 16px; color:white; margin-left:8px;">Apply</button>
+      <p style="font-size: 11px; margin-top: 8px;">*Real ads need full AdSense script and approval. Demo updates placeholder text.</p>
+    </div>
+  </div>
+
+  <!-- Category Filters -->
+  <div class="categories">
+    <button class="cat-btn active" data-category="all"><i class="fas fa-th-large"></i> All Tools</button>
+    <button class="cat-btn" data-category="image"><i class="fas fa-image"></i> Image Tools</button>
+    <button class="cat-btn" data-category="pdf"><i class="fas fa-file-pdf"></i> PDF Tools</button>
+    <button class="cat-btn" data-category="popular"><i class="fas fa-fire"></i> Popular</button>
+  </div>
+
+  <!-- Dynamic Tools Grid -->
+  <div class="tools-grid" id="toolsGrid"></div>
+
+  <!-- Statistics / Trust Badges -->
+  <div class="stats-row">
+    <div class="stat-item"><div class="stat-number">1M+</div><div>Files Processed</div></div>
+    <div class="stat-item"><div class="stat-number">100%</div><div>Privacy First</div></div>
+    <div class="stat-item"><div class="stat-number">30+</div><div>Professional Tools</div></div>
+    <div class="stat-item"><div class="stat-number">24/7</div><div>Free Access</div></div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-col">
+      <h4>ToolHub Pro</h4>
+      <a href="#">About Us</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms of Service</a>
+      <a href="#">Contact</a>
+    </div>
+    <div class="footer-col">
+      <h4>Image Tools</h4>
+      <a href="#">Compress Image</a>
+      <a href="#">Resize Image</a>
+      <a href="#">Crop & Rotate</a>
+      <a href="#">Convert Format</a>
+    </div>
+    <div class="footer-col">
+      <h4>PDF Tools</h4>
+      <a href="#">Merge PDF</a>
+      <a href="#">Split PDF</a>
+      <a href="#">PDF to JPG</a>
+      <a href="#">Compress PDF</a>
+    </div>
+    <div class="footer-col">
+      <h4>Follow</h4>
+      <a href="#"><i class="fab fa-twitter"></i> Twitter</a>
+      <a href="#"><i class="fab fa-github"></i> GitHub</a>
+      <a href="#"><i class="fab fa-linkedin"></i> LinkedIn</a>
+    </div>
+  </footer>
+  <div class="copyright">
+    © 2025 ToolHub Pro — All tools run locally in your browser. No data upload.
+  </div>
+</div>
+
+<script>
+  // Comprehensive Tools Database (Image + PDF + Popular)
+  const toolsDatabase = [
+    { id: 1, name: "Image Compressor", category: "image", popular: true, icon: "fas fa-compress-alt", desc: "Reduce image size up to 80% while preserving quality. Supports JPEG, PNG, WebP." },
+    { id: 2, name: "Image Resizer", category: "image", popular: true, icon: "fas fa-expand-alt", desc: "Resize images to exact dimensions or percentage. Maintain aspect ratio." },
+    { id: 3, name: "PNG to JPEG Converter", category: "image", popular: false, icon: "fas fa-exchange-alt", desc: "Convert PNG images to high-quality JPEG format instantly." },
+    { id: 4, name: "WebP Optimizer", category: "image", popular: false, icon: "fab fa-chrome", desc: "Convert & compress WebP images for modern web performance." },
+    { id: 5, name: "Image Cropper", category: "image", popular: true, icon: "fas fa-crop-alt", desc: "Crop any image with custom dimensions or preset ratios." },
+    { id: 6, name: "Background Remover", category: "image", popular: true, icon: "fas fa-magic", desc: "Remove background from images automatically (AI-powered)." },
+    { id: 7, name: "Rotate & Flip", category: "image", popular: false, icon: "fas fa-sync-alt", desc: "Rotate, flip horizontally or vertically with ease." },
+    { id: 8, name: "Add Watermark", category: "image", popular: false, icon: "fas fa-water", desc: "Protect images with text or logo watermark." },
+    { id: 9, name: "PDF Merger", category: "pdf", popular: true, icon: "fas fa-object-group", desc: "Combine multiple PDF files into one document quickly." },
+    { id: 10, name: "PDF Splitter", category: "pdf", popular: true, icon: "fas fa-cut", desc: "Extract or split PDF pages by range or every N pages." },
+    { id: 11, name: "PDF to JPG", category: "pdf", popular: true, icon: "fas fa-file-image", desc: "Convert PDF pages to high-quality JPG images." },
+    { id: 12, name: "JPG to PDF", category: "pdf", popular: false, icon: "fas fa-file-pdf", desc: "Convert images to PDF documents in one click." },
+    { id: 13, name: "Compress PDF", category: "pdf", popular: true, icon: "fas fa-file-archive", desc: "Reduce PDF file size while optimizing quality." },
+    { id: 14, name: "PDF Protector", category: "pdf", popular: false, icon: "fas fa-lock", desc: "Add password protection & permissions to PDFs." },
+    { id: 15, name: "PDF Unlocker", category: "pdf", popular: false, icon: "fas fa-unlock-alt", desc: "Remove PDF passwords (if you have permission)." },
+    { id: 16, name: "Image to PDF", category: "pdf", popular: true, icon: "fas fa-images", desc: "Batch convert images to a single PDF file." },
+    { id: 17, name: "HEIC to JPEG", category: "image", popular: false, icon: "fas fa-mobile-alt", desc: "Convert Apple HEIC images to standard JPEG." },
+    { id: 18, name: "Color Extractor", category: "image", popular: false, icon: "fas fa-palette", desc: "Extract dominant color palette from any image." },
+    { id: 19, name: "PDF Editor", category: "pdf", popular: true, icon: "fas fa-edit", desc: "Annotate, highlight, and edit PDF documents online." },
+    { id: 20, name: "Batch Image Resizer", category: "image", popular: false, icon: "fas fa-layer-group", desc: "Resize multiple images at once." }
+  ];
+
+  let currentCategory = "all";
+  let searchQuery = "";
+
+  function filterTools() {
+    return toolsDatabase.filter(tool => {
+      // category filter
+      let catMatch = false;
+      if (currentCategory === "all") catMatch = true;
+      else if (currentCategory === "popular") catMatch = tool.popular === true;
+      else catMatch = tool.category === currentCategory;
+      
+      if (!catMatch) return false;
+      
+      // search filter
+      if (searchQuery.trim() !== "") {
+        const query = searchQuery.toLowerCase();
+        return tool.name.toLowerCase().includes(query) || tool.desc.toLowerCase().includes(query);
+      }
+      return true;
+    });
+  }
+
+  function renderTools() {
+    const filtered = filterTools();
+    const grid = document.getElementById('toolsGrid');
+    if (filtered.length === 0) {
+      grid.innerHTML = `<div style="grid-column:1/-1; text-align:center; padding: 60px; background:white; border-radius: 40px;">
+        <i class="fas fa-search" style="font-size:3rem; color:#94a3b8;"></i>
+        <h3 style="margin-top:15px;">No tools found</h3>
+        <p>Try adjusting your search or category.</p>
+      </div>`;
+      return;
+    }
+    
+    grid.innerHTML = filtered.map(tool => `
+      <div class="tool-card" data-id="${tool.id}" data-toolname="${tool.name}">
+        <div class="tool-icon"><i class="${tool.icon}"></i></div>
+        <h3>${tool.name}</h3>
+        <p>${tool.desc}</p>
+        <span class="tool-badge">${tool.category === 'image' ? '🖼️ Image' : '📄 PDF'}</span>
+        ${tool.popular ? '<span class="tool-badge" style="background:#fef3c7; color:#92400e; margin-left:8px;">⭐ Popular</span>' : ''}
+      </div>
+    `).join('');
+    
+    // Attach click handlers to each card (simulate tool navigation)
+    document.querySelectorAll('.tool-card').forEach(card => {
+      card.addEventListener('click', (e) => {
+        const toolName = card.getAttribute('data-toolname') || card.querySelector('h3')?.innerText;
+        alert(`🚀 "${toolName}" tool is under active development.\n\nIn the full version, you'll be redirected to the dedicated tool page. All tools work 100% client-side.`);
+        // For seamless integration, you can replace window.location = `/tools/${toolId}`
+      });
+    });
+  }
+  
+  // category button active state and filter update
+  const catBtns = document.querySelectorAll('.cat-btn');
+  catBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      catBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      currentCategory = btn.getAttribute('data-category');
+      renderTools();
+    });
+  });
+  
+  // search functionality
+  const searchInput = document.getElementById('toolSearch');
+  const searchBtn = document.getElementById('searchBtn');
+  function performSearch() {
+    searchQuery = searchInput.value;
+    renderTools();
+  }
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+  <title>ToolHub Pro | Free Image & PDF Tools Online</title>
+  <meta name="description" content="Professional suite of free online tools: compress images, convert PDF, merge documents, resize photos, and more. 100% browser-based, fast, and secure.">
+  <meta name="keywords" content="image tools, pdf tools, compress image, pdf converter, image resizer, pdf merger, free online tools, productivity">
+  <meta name="author" content="ToolHub Pro">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.toolhubpro.com/">
+  <!-- Open Graph / Social Media -->
+  <meta property="og:title" content="ToolHub Pro - Ultimate Free Image & PDF Toolkit">
+  <meta property="og:description" content="30+ powerful tools for images and PDFs. Fast, private, and completely free. No registration required.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://via.placeholder.com/1200x630?text=ToolHub+Pro">
+  <meta name="twitter:card" content="summary_large_image">
+  <!-- Preconnect & Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  <!-- Font Awesome Icons (free CDN) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(135deg, #f8fafc 0%, #eef2ff 100%);
+      color: #0f172a;
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Header / Navigation */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      padding: 20px 0;
+      gap: 20px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 1.8rem;
+      font-weight: 800;
+      background: linear-gradient(135deg, #1e3a8a, #3b82f6);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      text-decoration: none;
+    }
+
+    .logo i {
+      background: none;
+      color: #3b82f6;
+      font-size: 2rem;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 28px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #334155;
+      font-weight: 500;
+      transition: 0.2s;
+    }
+
+    .nav-links a:hover {
+      color: #2563eb;
+    }
+
+    .btn-outline {
+      border: 1px solid #cbd5e1;
+      padding: 8px 20px;
+      border-radius: 40px;
+      background: white;
+    }
+
+    .btn-outline:hover {
+      background: #f1f5f9;
+      border-color: #3b82f6;
+    }
+
+    /* Hero Section */
+    .hero {
+      text-align: center;
+      padding: 60px 0 40px;
+    }
+
+    .hero h1 {
+      font-size: 3.2rem;
+      font-weight: 800;
+      background: linear-gradient(to right, #0f172a, #2563eb);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 1.2rem;
+      color: #475569;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+
+    .search-bar {
+      max-width: 600px;
+      margin: 40px auto 0;
+      display: flex;
+      background: white;
+      border-radius: 60px;
+      box-shadow: 0 10px 25px -5px rgba(0,0,0,0.05);
+      border: 1px solid #e2e8f0;
+      overflow: hidden;
+    }
+
+    .search-bar input {
+      flex: 1;
+      padding: 16px 24px;
+      border: none;
+      outline: none;
+      font-size: 1rem;
+      font-family: 'Inter', sans-serif;
+    }
+
+    .search-bar button {
+      background: #2563eb;
+      border: none;
+      padding: 0 28px;
+      color: white;
+      font-weight: 600;
+      cursor: pointer;
+      transition: 0.2s;
+      font-size: 1rem;
+    }
+
+    .search-bar button:hover {
+      background: #1d4ed8;
+    }
+
+    /* Category Tabs */
+    .categories {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+      margin: 40px 0 30px;
+    }
+
+    .cat-btn {
+      background: white;
+      border: 1px solid #e2e8f0;
+      padding: 10px 24px;
+      border-radius: 40px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.2s;
+      font-size: 0.9rem;
+      color: #1e293b;
+    }
+
+    .cat-btn i {
+      margin-right: 8px;
+    }
+
+    .cat-btn.active {
+      background: #2563eb;
+      color: white;
+      border-color: #2563eb;
+      box-shadow: 0 8px 14px -8px rgba(37,99,235,0.4);
+    }
+
+    /* Tools Grid - Cards now act as hyperlink containers */
+    .tools-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 28px;
+      margin: 40px 0 60px;
+    }
+
+    .tool-card {
+      background: white;
+      border-radius: 28px;
+      padding: 24px;
+      transition: all 0.25s ease;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.02);
+      border: 1px solid #eef2ff;
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+      text-decoration: none;
+      display: block;
+      color: inherit;
+    }
+
+    .tool-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 30px -12px rgba(0,0,0,0.12);
+      border-color: #cbdff2;
+    }
+
+    .tool-icon {
+      font-size: 2.5rem;
+      color: #2563eb;
+      margin-bottom: 18px;
+    }
+
+    .tool-card h3 {
+      font-size: 1.35rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .tool-card p {
+      color: #64748b;
+      font-size: 0.85rem;
+      margin-bottom: 16px;
+      line-height: 1.4;
+    }
+
+    .tool-badge {
+      display: inline-block;
+      background: #eef2ff;
+      padding: 4px 12px;
+      border-radius: 40px;
+      font-size: 0.7rem;
+      font-weight: 600;
+      color: #1e40af;
+    }
+
+    /* Advertisement section (monetization ready) */
+    .ad-section {
+      background: #ffffffcc;
+      backdrop-filter: blur(2px);
+      border-radius: 32px;
+      padding: 20px;
+      text-align: center;
+      margin: 40px 0;
+      border: 1px solid #e2e8f0;
+    }
+
+    .ad-label {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: #64748b;
+      margin-bottom: 12px;
+    }
+
+    .ad-placeholder {
+      background: #f1f5f9;
+      border-radius: 20px;
+      padding: 30px;
+      color: #334155;
+      font-size: 0.9rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+
+    /* Feature Stats */
+    .stats-row {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 30px;
+      background: linear-gradient(135deg, #0f172a, #1e293b);
+      border-radius: 48px;
+      padding: 50px 40px;
+      margin: 60px 0;
+      color: white;
+    }
+
+    .stat-item {
+      text-align: center;
+      flex: 1;
+      min-width: 150px;
+    }
+
+    .stat-number {
+      font-size: 2.5rem;
+      font-weight: 800;
+    }
+
+    /* Footer */
+    footer {
+      border-top: 1px solid #e2e8f0;
+      padding: 40px 0 30px;
+      margin-top: 40px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 30px;
+    }
+
+    .footer-col h4 {
+      margin-bottom: 15px;
+      font-weight: 700;
+    }
+
+    .footer-col a {
+      display: block;
+      color: #64748b;
+      text-decoration: none;
+      font-size: 0.85rem;
+      margin-bottom: 8px;
+      transition: color 0.2s;
+    }
+
+    .footer-col a:hover {
+      color: #2563eb;
+    }
+
+    .copyright {
+      text-align: center;
+      padding-top: 30px;
+      font-size: 0.8rem;
+      color: #64748b;
+    }
+
+    /* responsive */
+    @media (max-width: 768px) {
+      .hero h1 {
+        font-size: 2.2rem;
+      }
+      .navbar {
+        flex-direction: column;
+        text-align: center;
+      }
+      .stats-row {
+        flex-direction: column;
+        text-align: center;
+      }
+      .container {
+        padding: 0 20px;
+      }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .tool-card {
+      animation: fadeIn 0.4s ease forwards;
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <!-- Navigation with hyperlinks -->
+  <div class="navbar">
+    <a href="/" class="logo">
+      <i class="fas fa-cogs"></i>
+      <span>ToolHub Pro</span>
+    </a>
+    <div class="nav-links">
+      <a href="/">Home</a>
+      <a href="/image-tools">Image Tools</a>
+      <a href="/pdf-tools">PDF Tools</a>
+      <a href="/blog">Blog</a>
+      <a href="/favorites" class="btn-outline"><i class="fas fa-star"></i> Favorites</a>
+    </div>
+  </div>
+
+  <!-- Hero -->
+  <div class="hero">
+    <h1>Your All-in-One Toolkit<br>for Images & PDFs</h1>
+    <p>Free, fast, and secure — over 30 professional tools to edit, compress, convert, and optimize your files directly in your browser.</p>
+    <div class="search-bar">
+      <input type="text" id="toolSearch" placeholder="Search tools... e.g., 'compress image', 'merge PDF'">
+      <button id="searchBtn"><i class="fas fa-search"></i> Search</button>
+    </div>
+  </div>
+
+  <!-- Ad Space (Google AdSense ready) with hyperlink demo integration -->
+  <div class="ad-section">
+    <div class="ad-label">SPONSORED — ADVERTISEMENT</div>
+    <div class="ad-placeholder" id="googleAdSlot">
+      <i class="fas fa-ad" style="font-size: 1.5rem;"></i>
+      <span>Your Google AdSense Ad Unit — Replace with your code (data-ad-slot)</span>
+      <small style="display: block; width:100%; margin-top:6px;">📌 Insert AdSense script in &lt;head&gt; or replace this div with <ins> class="adsbygoogle"</ins></small>
+    </div>
+    <!-- Simple ID configuration for demo -->
+    <div style="margin-top: 16px; background:#f9f9ff; border-radius: 60px; padding: 10px 18px; display: inline-block; font-size:13px;">
+      <label>🔧 Ad Unit ID (optional): <input type="text" id="adsenseInput" placeholder="ca-pub-XXXX/123456789" style="border-radius: 40px; border:1px solid #ccc; padding:5px 12px;"></label>
+      <button id="applyAdBtn" style="background:#3b82f6; border:none; border-radius:40px; padding:5px 16px; color:white; margin-left:8px; cursor:pointer;">Apply</button>
+      <p style="font-size: 11px; margin-top: 8px;">*Real ads need full AdSense script and approval. Demo updates placeholder text.</p>
+    </div>
+  </div>
+
+  <!-- Category Filters -->
+  <div class="categories">
+    <button class="cat-btn active" data-category="all"><i class="fas fa-th-large"></i> All Tools</button>
+    <button class="cat-btn" data-category="image"><i class="fas fa-image"></i> Image Tools</button>
+    <button class="cat-btn" data-category="pdf"><i class="fas fa-file-pdf"></i> PDF Tools</button>
+    <button class="cat-btn" data-category="popular"><i class="fas fa-fire"></i> Popular</button>
+  </div>
+
+  <!-- Dynamic Tools Grid (each card is a working hyperlink) -->
+  <div class="tools-grid" id="toolsGrid"></div>
+
+  <!-- Statistics / Trust Badges -->
+  <div class="stats-row">
+    <div class="stat-item"><div class="stat-number">1M+</div><div>Files Processed</div></div>
+    <div class="stat-item"><div class="stat-number">100%</div><div>Privacy First</div></div>
+    <div class="stat-item"><div class="stat-number">30+</div><div>Professional Tools</div></div>
+    <div class="stat-item"><div class="stat-number">24/7</div><div>Free Access</div></div>
+  </div>
+
+  <!-- Footer with relevant hyperlinks -->
+  <footer>
+    <div class="footer-col">
+      <h4>ToolHub Pro</h4>
+      <a href="/about">About Us</a>
+      <a href="/privacy">Privacy Policy</a>
+      <a href="/terms">Terms of Service</a>
+      <a href="/contact">Contact</a>
+    </div>
+    <div class="footer-col">
+      <h4>Image Tools</h4>
+      <a href="/compress-image">Compress Image</a>
+      <a href="/resize-image">Resize Image</a>
+      <a href="/crop-image">Crop & Rotate</a>
+      <a href="/convert-format">Convert Format</a>
+    </div>
+    <div class="footer-col">
+      <h4>PDF Tools</h4>
+      <a href="/merge-pdf">Merge PDF</a>
+      <a href="/split-pdf">Split PDF</a>
+      <a href="/pdf-to-jpg">PDF to JPG</a>
+      <a href="/compress-pdf">Compress PDF</a>
+    </div>
+    <div class="footer-col">
+      <h4>Follow</h4>
+      <a href="https://twitter.com/toolhubpro" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter"></i> Twitter</a>
+      <a href="https://github.com/toolhubpro" target="_blank" rel="noopener noreferrer"><i class="fab fa-github"></i> GitHub</a>
+      <a href="https://linkedin.com/company/toolhubpro" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i> LinkedIn</a>
+    </div>
+  </footer>
+  <div class="copyright">
+    © 2025 ToolHub Pro — All tools run locally in your browser. No data upload.
+  </div>
+</div>
+
+<script>
+  // Comprehensive Tools Database (Image + PDF + Popular)
+  const toolsDatabase = [
+    { id: 1, name: "Image Compressor", category: "image", popular: true, icon: "fas fa-compress-alt", desc: "Reduce image size up to 80% while preserving quality. Supports JPEG, PNG, WebP.", url: "/tools/image-compressor" },
+    { id: 2, name: "Image Resizer", category: "image", popular: true, icon: "fas fa-expand-alt", desc: "Resize images to exact dimensions or percentage. Maintain aspect ratio.", url: "/tools/image-resizer" },
+    { id: 3, name: "PNG to JPEG Converter", category: "image", popular: false, icon: "fas fa-exchange-alt", desc: "Convert PNG images to high-quality JPEG format instantly.", url: "/tools/png-to-jpeg" },
+    { id: 4, name: "WebP Optimizer", category: "image", popular: false, icon: "fab fa-chrome", desc: "Convert & compress WebP images for modern web performance.", url: "/tools/webp-optimizer" },
+    { id: 5, name: "Image Cropper", category: "image", popular: true, icon: "fas fa-crop-alt", desc: "Crop any image with custom dimensions or preset ratios.", url: "/tools/image-cropper" },
+    { id: 6, name: "Background Remover", category: "image", popular: true, icon: "fas fa-magic", desc: "Remove background from images automatically (AI-powered).", url: "/tools/background-remover" },
+    { id: 7, name: "Rotate & Flip", category: "image", popular: false, icon: "fas fa-sync-alt", desc: "Rotate, flip horizontally or vertically with ease.", url: "/tools/rotate-flip" },
+    { id: 8, name: "Add Watermark", category: "image", popular: false, icon: "fas fa-water", desc: "Protect images with text or logo watermark.", url: "/tools/add-watermark" },
+    { id: 9, name: "PDF Merger", category: "pdf", popular: true, icon: "fas fa-object-group", desc: "Combine multiple PDF files into one document quickly.", url: "/tools/pdf-merger" },
+    { id: 10, name: "PDF Splitter", category: "pdf", popular: true, icon: "fas fa-cut", desc: "Extract or split PDF pages by range or every N pages.", url: "/tools/pdf-splitter" },
+    { id: 11, name: "PDF to JPG", category: "pdf", popular: true, icon: "fas fa-file-image", desc: "Convert PDF pages to high-quality JPG images.", url: "/tools/pdf-to-jpg" },
+    { id: 12, name: "JPG to PDF", category: "pdf", popular: false, icon: "fas fa-file-pdf", desc: "Convert images to PDF documents in one click.", url: "/tools/jpg-to-pdf" },
+    { id: 13, name: "Compress PDF", category: "pdf", popular: true, icon: "fas fa-file-archive", desc: "Reduce PDF file size while optimizing quality.", url: "/tools/compress-pdf" },
+    { id: 14, name: "PDF Protector", category: "pdf", popular: false, icon: "fas fa-lock", desc: "Add password protection & permissions to PDFs.", url: "/tools/pdf-protector" },
+    { id: 15, name: "PDF Unlocker", category: "pdf", popular: false, icon: "fas fa-unlock-alt", desc: "Remove PDF passwords (if you have permission).", url: "/tools/pdf-unlocker" },
+    { id: 16, name: "Image to PDF", category: "pdf", popular: true, icon: "fas fa-images", desc: "Batch convert images to a single PDF file.", url: "/tools/image-to-pdf" },
+    { id: 17, name: "HEIC to JPEG", category: "image", popular: false, icon: "fas fa-mobile-alt", desc: "Convert Apple HEIC images to standard JPEG.", url: "/tools/heic-to-jpeg" },
+    { id: 18, name: "Color Extractor", category: "image", popular: false, icon: "fas fa-palette", desc: "Extract dominant color palette from any image.", url: "/tools/color-extractor" },
+    { id: 19, name: "PDF Editor", category: "pdf", popular: true, icon: "fas fa-edit", desc: "Annotate, highlight, and edit PDF documents online.", url: "/tools/pdf-editor" },
+    { id: 20, name: "Batch Image Resizer", category: "image", popular: false, icon: "fas fa-layer-group", desc: "Resize multiple images at once.", url: "/tools/batch-resizer" }
+  ];
+
+  let currentCategory = "all";
+  let searchQuery = "";
+
+  function filterTools() {
+    return toolsDatabase.filter(tool => {
+      // category filter
+      let catMatch = false;
+      if (currentCategory === "all") catMatch = true;
+      else if (currentCategory === "popular") catMatch = tool.popular === true;
+      else catMatch = tool.category === currentCategory;
+      
+      if (!catMatch) return false;
+      
+      // search filter
+      if (searchQuery.trim() !== "") {
+        const query = searchQuery.toLowerCase();
+        return tool.name.toLowerCase().includes(query) || tool.desc.toLowerCase().includes(query);
+      }
+      return true;
+    });
+  }
+
+  function renderTools() {
+    const filtered = filterTools();
+    const grid = document.getElementById('toolsGrid');
+    if (filtered.length === 0) {
+      grid.innerHTML = `<div style="grid-column:1/-1; text-align:center; padding: 60px; background:white; border-radius: 40px;">
+        <i class="fas fa-search" style="font-size:3rem; color:#94a3b8;"></i>
+        <h3 style="margin-top:15px;">No tools found</h3>
+        <p>Try adjusting your search or category.</p>
+      </div>`;
+      return;
+    }
+    
+    // Each tool-card is a direct hyperlink (<a>) to the tool page
+    grid.innerHTML = filtered.map(tool => `
+      <a href="${tool.url}" class="tool-card" data-id="${tool.id}" data-toolname="${tool.name}">
+        <div class="tool-icon"><i class="${tool.icon}"></i></div>
+        <h3>${tool.name}</h3>
+        <p>${tool.desc}</p>
+        <span class="tool-badge">${tool.category === 'image' ? '🖼️ Image' : '📄 PDF'}</span>
+        ${tool.popular ? '<span class="tool-badge" style="background:#fef3c7; color:#92400e; margin-left:8px;">⭐ Popular</span>' : ''}
+      </a>
+    `).join('');
+  }
+  
+  // category button active state and filter update
+  const catBtns = document.querySelectorAll('.cat-btn');
+  catBtns.forEach(btn => {
+    btn.addEventListener('click', () => {
+      catBtns.forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      currentCategory = btn.getAttribute('data-category');
+      renderTools();
+    });
+  });
+  
+  // search functionality (already integrated with hyperlinks)
+  const searchInput = document.getElementById('toolSearch');
+  const searchBtn = document.getElementById('searchBtn');
+  function performSearch() {
+    searchQuery = searchInput.value;
+    renderTools();
+  }
+  searchBtn.addEventListener('click', performSearch);
+  searchInput.addEventListener('keyup', (e) => {
+    if (e.key === 'Enter') performSearch();
+  });
+  
+  // simple AdSense integration simulation (monetization ready)
+  const applyAdBtn = document.getElementById('applyAdBtn');
+  const adsenseInput = document.getElementById('adsenseInput');
+  const adPlaceholder = document.getElementById('googleAdSlot');
+  
+  function updateAdUnit(adCodeOrId) {
+    if (!adCodeOrId.trim()) {
+      adPlaceholder.innerHTML = `<i class="fas fa-ad" style="font-size: 1.5rem;"></i>
+      <span>Your Google AdSense Ad Unit — Replace with your code (data-ad-slot)</span>
+      <small style="display: block; width:100%; margin-top:6px;">📌 Insert AdSense script in &lt;head&gt; or replace this div with Adsense code</small>`;
+      return;
+    }
+    // Real integration would dynamically load adsbygoogle script
+    adPlaceholder.innerHTML = `
+      <div style="background:#eef2ff; padding:12px; border-radius: 24px; width:100%;">
+        <i class="fab fa-google"></i> <strong>AdSense Unit Active</strong><br>
+        <span style="font-size:12px;">Unit ID: ${escapeHtml(adCodeOrId)}</span>
+        <div style="margin-top: 8px; background:#fff; border-radius: 12px; padding: 10px; font-size:11px;">
+          ⚡ For production: Replace this div with official AdSense code:<br>
+          &lt;ins class="adsbygoogle" data-ad-slot="${escapeHtml(adCodeOrId)}"&gt;&lt;/ins&gt;
+        </div>
+      </div>
+    `;
+  }
+  
+  function escapeHtml(str) {
+    return str.replace(/[&<>]/g, function(m) {
+      if (m === '&') return '&amp;';
+      if (m === '<') return '&lt;';
+      if (m === '>') return '&gt;';
+      return m;
+    });
+  }
+  
+  applyAdBtn.addEventListener('click', () => {
+    const idValue = adsenseInput.value.trim();
+    if (idValue) updateAdUnit(idValue);
+    else updateAdUnit('');
+  });
+  
+  // Initial render
+  renderTools();
+
+  // Optional: subtle scroll reveal effect (basic)
+  const observerOptions = { threshold: 0.1, rootMargin: "0px 0px -20px 0px" };
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.style.opacity = "1";
+        entry.target.style.transform = "translateY(0)";
+        observer.unobserve(entry.target);
+      }
+    });
+  }, observerOptions);
+  
+  // Re-run observer after dynamic rendering using MutationObserver
+  function observeCards() {
+    document.querySelectorAll('.tool-card').forEach(card => {
+      card.style.opacity = "0";
+      card.style.transform = "translateY(12px)";
+      card.style.transition = "all 0.3s ease";
+      observer.observe(card);
+    });
+  }
+  
+  // initial observe after render
+  setTimeout(observeCards, 50);
+  
+  // Re-observe when tools grid is re-rendered (category/search)
+  const originalRender = renderTools;
+  window.renderTools = function() {
+    originalRender();
+    observeCards();
+  };
+  renderTools = function() {
+    originalRender();
+    observeCards();
+  };
+  // Override the renderTools globally
+  window.renderTools = renderTools;
+  renderTools();
+</script>
+</body>
+</html>
+  
+  function updateAdUnit(adCodeOrId) {
+    if (!adCodeOrId.trim()) {
+      adPlaceholder.innerHTML = `<i class="fas fa-ad" style="font-size: 1.5rem;"></i>
+      <span>Your Google AdSense Ad Unit — Replace with your code (data-ad-slot)</span>
+      <small style="display: block; width:100%; margin-top:6px;">📌 Insert AdSense script in &lt;head&gt; or replace this div with Adsense code</small>`;
+      return;
+    }
+    // Real integration would dynamically load adsbygoogle script
+    adPlaceholder.innerHTML = `
+      <div style="background:#eef2ff; padding:12px; border-radius: 24px; width:100%;">
+        <i class="fab fa-google"></i> <strong>AdSense Unit Active</strong><br>
+        <span style="font-size:12px;">Unit ID: ${escapeHtml(adCodeOrId)}</span>
+        <div style="margin-top: 8px; background:#fff; border-radius: 12px; padding: 10px; font-size:11px;">
+          ⚡ For production: Replace this div with official AdSense code:<br>
+          &lt;ins class="adsbygoogle" data-ad-slot="${escapeHtml(adCodeOrId)}"&gt;&lt;/ins&gt;
+        </div>
+      </div>
+    `;
+  }
+  
+  function escapeHtml(str) {
+    return str.replace(/[&<>]/g, function(m) {
+      if (m === '&') return '&amp;';
+      if (m === '<') return '&lt;';
+      if (m === '>') return '&gt;';
+      return m;
+    });
+  }
+  
+  applyAdBtn.addEventListener('click', () => {
+    const idValue = adsenseInput.value.trim();
+    if (idValue) updateAdUnit(idValue);
+    else updateAdUnit('');
+  });
+  
+  // Initial render
+  renderTools();
+
+  // Optional: subtle scroll reveal effect (basic)
+  const observerOptions = { threshold: 0.1, rootMargin: "0px 0px -20px 0px" };
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.style.opacity = "1";
+        entry.target.style.transform = "translateY(0)";
+        observer.unobserve(entry.target);
+      }
+    });
+  }, observerOptions);
+  document.querySelectorAll('.tool-card').forEach(card => {
+    card.style.opacity = "0";
+    card.style.transform = "translateY(12px)";
+    card.style.transition = "all 0.3s ease";
+    observer.observe(card);
+  });
+</script>
+</body>
+</html>
